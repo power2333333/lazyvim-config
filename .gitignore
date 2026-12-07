@@ -1,0 +1,8 @@
+/cache/
+/data/
+/state/
+/tools/clangd/*
+!/tools/clangd/mingw.example.json
+/tools/jdtls/
+/tools/language-servers/node_modules/
+*.log
